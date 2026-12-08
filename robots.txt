@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://mmpi.suntine.link/sitemap.xml
+Sitemap: https://mmpi.suntine.link/sitemap.xml
